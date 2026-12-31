@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #07080d;
+  --surface: #0d0f17;
+  --text: #f7f7fb;
+  --muted: #9296a8;
+  --violet: #8b5cf6;
+  --blue: #38bdf8;
+  --line: rgba(255, 255, 255, 0.12);
+  color: var(--text);
+  background: var(--bg);
+  font-family: "Aptos", "Segoe UI Variable", "Segoe UI", ui-sans-serif, system-ui,
+    -apple-system, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Aptos Display", "Segoe UI Variable Display", "Segoe UI",
+    ui-sans-serif, system-ui, sans-serif;
+}
+
+p {
+  line-height: 1.72;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  scroll-padding-top: 96px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(139, 92, 246, 0.12), transparent 28rem),
+    radial-gradient(circle at 85% 32%, rgba(56, 189, 248, 0.08), transparent 24rem),
+    var(--bg);
+}
+
+body,
+button,
+a {
+  font-family: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  color: #07080d;
+  background: var(--blue);
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+}
